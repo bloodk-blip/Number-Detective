@@ -82,3 +82,6 @@ number-detective/
 Kaylie Blood
 
 Created November 30, 2026
+
+## Videos
+- [Code Demo](https://youtu.be/TIpN1ryxuf4)
